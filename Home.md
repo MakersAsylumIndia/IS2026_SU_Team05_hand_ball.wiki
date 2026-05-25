@@ -19,7 +19,7 @@ You’ll be using the **GitHub Wiki** to update all your project details in a st
 
 ## 🧠 What to Do First
 
-Start by writing a **brief introduction** to your project in the [Project Details Wiki Page](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Project-Details)
+Start by writing a **brief introduction** to your project in the [Project Details Wiki Page](Project-Details)
 
 🔹 Title of your Project  
 🔹 What problem are you solving?  
