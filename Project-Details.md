@@ -1,21 +1,15 @@
 ## Project Title
-Write the name of your project here.
-Example: “Smart Composting System”
+Hand Ball Game
 ___
 
 ## Problem Statement
-Briefly describe the problem you're solving and why it matters.
-Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”
+For entertainment purposes for all age to enjoy.
 ___
 
 ## Solution
-Summarize how your project solves the problem using technology/design.
+A handball mat: a canvas/sheet that can be attached to a wall: rebound a ball onto a wall, closer to a bullseye gives more points. It will be a game for entertainment that all age group can enjoy without getting bored
 ___
 
 ## Additional Information
-Is there any additional information you would like to share about this project - inspiration, future goals etc
-___
-
-## TLDR
-Describe your project in 140 characters
+2 player game but 4 can also play by dividing themselves into 2 teams
 ___
