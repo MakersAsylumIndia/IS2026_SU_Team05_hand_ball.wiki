@@ -3,7 +3,7 @@ Hand Ball Game
 ___
 
 ## Problem Statement
-For entertainment purposes for all age to enjoy.
+For entertainment purposes for all ages to enjoy.
 ___
 
 ## Solution
