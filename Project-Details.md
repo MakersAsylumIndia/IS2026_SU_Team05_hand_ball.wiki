@@ -31,7 +31,6 @@ How It Works
 ___
 
 ## Additional Information
-A handball mat: a canvas/sheet that can be attached to a wall anywhere around your house. Our game uses a velostat (pressure sensor) to detect where the ball has been hit and accordingly awards points. We use a 16/16 RGB matrix that displays where the target should be hit. We also use an OLED as the scoreboard for each player/team.
 
-2-player game, but 4 can also play by dividing themselves into 2 teams
+This works as a 2-player game, but 4 or 6 can also play by dividing themselves into 2 teams.
 ___
